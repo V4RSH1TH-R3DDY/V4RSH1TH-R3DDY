@@ -1,8 +1,3 @@
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=900&color=7EE787&center=true&vCenter=true&width=600&lines=Linux+systems;Agentic+AI;Kernel+hacking;Rust+%26+C" alt="typing" />
-
-</div>
 
 ```
 __     __    _     ____   ____   _   _  ___  _____  _   _
@@ -13,7 +8,6 @@ __     __    _     ____   ____   _   _  ___  _____  _   _
 ```
 
 ```
-
   os       i use arch btw
   shell    zsh / bash
   editor   neovim
