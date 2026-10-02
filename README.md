@@ -13,9 +13,8 @@ __     __    _     ____   ____   _   _  ___  _____  _   _
 ```
 
 ```
-  [ your face ascii goes here ]
 
-  os       Arch Linux
+  os       i use arch btw
   shell    zsh / bash
   editor   neovim
   langs    rust, c, python, ts
