@@ -4,15 +4,14 @@
 
 ```text
   os       i use arch btw
-  shell    zsh / bash
-  editor   neovim
+  shell    zsh / bash 
   langs    rust, c, python, ts
-  focus    kernels, agents, orbital sims
+  focus    operating systems, agents, LLMs
 ```
 
 ## About
 
-I build low-level Linux and OS components, and I'm exploring agentic AI: LLM agents that use tools and operate on real systems.
+I build low-level Linux and OS components, and I'm exploring Agentic AI: LLM agents that use tools and operate on real systems.
 
 ## Stack
 
