@@ -9,12 +9,10 @@
     </td>
     <td valign="middle">
       <p>
-        ```
-            os       i use arch btw
-            shell    zsh / bash
-            langs    rust, c, python, ts
-            focus    operating systems, agents, LLMs
-        ```
+            os       i use arch btw\n
+            shell    zsh / bash\n
+            langs    rust, c, python, ts\n
+            focus    operating systems, agents, LLMs\n
       </p>
     </td>
   </tr>
