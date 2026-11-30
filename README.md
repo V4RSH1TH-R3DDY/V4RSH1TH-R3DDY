@@ -1,20 +1,13 @@
+<p align="center">
+  <img src="./nothing-header.png" width="100%" alt="Varshith" />
+</p>
 
-```
-__     __    _     ____   ____   _   _  ___  _____  _   _
-\ \   / /   / \   |  _ \ / ___| | | | ||_ _||_   _|| | | |
- \ \ / /   / _ \  | |_) |\___ \ | |_| | | |   | |  | |_| |
-  \ V /   / ___ \ |  _ <  ___) ||  _  | | |   | |  |  _  |
-   \_/   /_/   \_\|_| \_\|____/ |_| |_||___|  |_|  |_| |_|
-```
-
-```
+```text
   os       i use arch btw
   shell    zsh / bash
   editor   neovim
   langs    rust, c, python, ts
   focus    kernels, agents, orbital sims
-```
-```
 ```
 
 ## About
@@ -23,19 +16,13 @@ I build low-level Linux and OS components, and I'm exploring agentic AI: LLM age
 
 ## Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=rust,c,py,ts,java,bash,linux,arch,neovim,git,docker,react,nextjs,postgres&perline=14" alt="stack" />
-</p>
+`Rust` · `C` · `Python` · `TypeScript` · `Java` · `Bash`\
+`Linux` · `Arch` · `Neovim` · `Git` · `Docker`\
+`React` · `Next.js` · `PostgreSQL`
 
 ## Stats
 
 <p align="center">
-  <img height="140" src="https://github-readme-stats.vercel.app/api?username=V4RSH1TH-R3DDY&show_icons=true&hide_border=true&theme=algolia&rank_icon=github" alt="stats" />
-  <img height="140" src="https://github-readme-stats.vercel.app/api/top-langs/?username=V4RSH1TH-R3DDY&layout=compact&hide_border=true&theme=algolia" alt="langs" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/V4RSH1TH-R3DDY"><img src="https://skillicons.dev/icons?i=github" height="28" alt="github" /></a>
-  <a href="mailto:youremail@example.com"><img src="https://skillicons.dev/icons?i=gmail" height="28" alt="email" /></a>
-  <a href="https://www.linkedin.com/in/your-linkedin"><img src="https://skillicons.dev/icons?i=linkedin" height="28" alt="linkedin" /></a>
+  <img height="140" src="https://github-readme-stats.vercel.app/api?username=V4RSH1TH-R3DDY&amp;show_icons=true&amp;hide_border=true&amp;bg_color=111111&amp;title_color=ff5d60&amp;text_color=f1f1f1&amp;icon_color=ff5d60&amp;rank_icon=github" alt="GitHub activity for Varshith" />
+  <img height="140" src="https://github-readme-stats.vercel.app/api/top-langs/?username=V4RSH1TH-R3DDY&amp;layout=compact&amp;hide_border=true&amp;bg_color=111111&amp;title_color=ff5d60&amp;text_color=f1f1f1" alt="Most-used languages on Varshith's GitHub" />
 </p>
