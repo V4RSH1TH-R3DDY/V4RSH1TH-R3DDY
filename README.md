@@ -4,23 +4,23 @@
 
 <table>
   <tr>
-    <td valign="middle">
-      <p>I build low-level Linux and OS components, and I'm exploring Agentic AI: LLM agents that use tools and operate on real systems.</p>
-    </td>
     <td width="32%" align="center" valign="middle">
       <img src="./assets/dot-matrix-portrait.png" width="230" alt="Dot-matrix portrait of Varshith speaking into a microphone" />
+    </td>
+    <td valign="middle">
+      <p>
+        ```
+            os       i use arch btw
+            shell    zsh / bash
+            langs    rust, c, python, ts
+            focus    operating systems, agents, LLMs
+        ```
+      </p>
     </td>
   </tr>
 </table>
 
-```text
-  os       i use arch btw
-  shell    zsh / bash
-  langs    rust, c, python, ts
-  focus    operating systems, agents, LLMs
-```
-
-## Selected projects
+## Projects
 
 [![rust-os — A small operating system written in Rust](./assets/rust-os.png)](https://github.com/V4RSH1TH-R3DDY/rust-os)
 
